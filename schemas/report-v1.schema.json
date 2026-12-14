@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sentinel public evidence report",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "observed_at",
+    "source",
+    "component",
+    "verification",
+    "exposure",
+    "urgency",
+    "summary",
+    "recommendation",
+    "gaps",
+    "synthetic"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "observed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "url",
+        "published_at"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "published_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        }
+      }
+    },
+    "component": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verification": {
+      "enum": [
+        "reported",
+        "source-confirmed",
+        "locally-reproduced",
+        "independently-reproduced",
+        "unknown"
+      ]
+    },
+    "exposure": {
+      "enum": [
+        "confirmed",
+        "potential",
+        "not-established",
+        "unknown"
+      ]
+    },
+    "urgency": {
+      "enum": [
+        "monitor",
+        "low",
+        "medium",
+        "high",
+        "critical"
+      ]
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "recommendation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "gaps": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "synthetic": {
+      "type": "boolean"
+    },
+    "supersedes": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}
