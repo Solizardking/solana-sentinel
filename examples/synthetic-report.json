@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "id": "synthetic-001",
+  "observed_at": "2026-12-14T00:00:00Z",
+  "source": {
+    "url": "https://example.org/synthetic-advisory",
+    "published_at": null
+  },
+  "component": "Synthetic accounting service",
+  "verification": "unknown",
+  "exposure": "unknown",
+  "urgency": "monitor",
+  "summary": "Fictional fixture illustrating incomplete evidence; not an actual advisory.",
+  "recommendation": "Review dependency inventory before making an exposure determination.",
+  "gaps": [
+    "No verified advisory",
+    "No deployed inventory"
+  ],
+  "synthetic": true
+}
