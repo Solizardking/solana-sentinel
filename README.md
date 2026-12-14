@@ -49,7 +49,9 @@ This repository initially publishes documentation, not the private monitoring ru
 - [LEAN Trading](https://github.com/Solizardking/pShip)
 - [CLAWD Wallet](https://github.com/Solizardking/clawd-wallet)
 
-License selection pending maintainer review.
+## Licensing
+
+Proposed [CLAWD Sovereign Research License](LICENSE.md): source-available for noncommercial research and hackathon evaluation; commercial rights reserved. Third-party licenses remain applicable. Adoption subject to maintainer approval.
 
 ## Machine-readable reports
 
