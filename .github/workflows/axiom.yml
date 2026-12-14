@@ -1,0 +1,31 @@
+name: AXIOM Lean kernel
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  kernel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@v1
+        with:
+          auto-config: false
+          build: false
+          test: false
+      - name: Kernel check and axiom inventory
+        shell: bash
+        run: |
+          set -euo pipefail
+          lean --version
+          lean Axiom/Hydra.lean 2>&1 | tee axiom-audit.txt
+          if grep -E 'sorryAx|declaration uses.*sorry' axiom-audit.txt; then exit 1; fi
+          test "$(grep -Ec 'depends on axioms|does not depend on any axioms' axiom-audit.txt)" -eq 5
+      - uses: actions/upload-artifact@v4
+        with:
+          name: axiom-audit
+          path: axiom-audit.txt
