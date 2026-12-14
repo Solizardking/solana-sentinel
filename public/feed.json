@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "publication_mode": "manual-reviewed-static",
+  "items": [
+    {
+      "id": "hylo-2026-12",
+      "kind": "incident-analysis",
+      "title": "Hylo defensive lessons",
+      "path": "docs/hylo.md",
+      "status": "reported",
+      "limitations": "Preliminary reported figures; not independently reconciled."
+    },
+    {
+      "id": "hydra-synthetic",
+      "kind": "research",
+      "title": "Synthetic integer accounting model",
+      "path": "docs/hydra.md",
+      "status": "implementation-published",
+      "limitations": "Bounded tests are not universal proofs."
+    },
+    {
+      "id": "axiom-hydra",
+      "kind": "formal-specification",
+      "title": "Five abstract accounting theorems",
+      "path": "Axiom/Hydra.lean",
+      "status": "implementation-published",
+      "limitations": "Kernel result not established by this feed."
+    },
+    {
+      "id": "hades-replay",
+      "kind": "evidence-methodology",
+      "title": "Reproducible proof receipt",
+      "path": "docs/hades.md",
+      "status": "implementation-published",
+      "limitations": "Independent certification pending."
+    }
+  ],
+  "production_authorized": false
+}
