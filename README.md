@@ -11,6 +11,7 @@ Public documentation for the CLAWD defensive security stack. [Security research 
 | SENTINEL | Passive advisory and incident intelligence | Scheduled monitoring reported active |
 | HYDRA | Accounting and solvency models | Research; independent certification pending |
 | AXIOM | Lean 4 specifications and evidence review | Scoped verification; executable correspondence not established |
+| SON OF ANTON / ARISTOTLE | Gated formal-verification operator | External submissions require explicit approval |
 | HADES | Independent evidence reproduction | Certification gated |
 | ZEUS | Policy enforcement architecture | Production enforcement gated |
 
@@ -21,6 +22,8 @@ flowchart TD
  C --> D[HYDRA models]
  D --> E[AXIOM proof review]
  E --> F[HADES independent reproduction]
+ E -. optional approved proof assistance .-> I[Son of Anton / Aristotle]
+ I --> E
  F --> G[Human release decision]
  G -. future gated integration .-> H[ZEUS]
 ```
@@ -41,6 +44,7 @@ This repository initially publishes documentation, not the private monitoring ru
 
 ## Related projects
 
+- [Son of Anton / Aristotle operator](https://github.com/Solizardking/aristotle-agent)
 - [AXIOM / HYDRA](https://github.com/Solizardking/lean-primitives)
 - [LEAN Trading](https://github.com/Solizardking/pShip)
 - [CLAWD Wallet](https://github.com/Solizardking/clawd-wallet)
@@ -52,3 +56,7 @@ License selection pending maintainer review.
 - [Report format v1](docs/report-format.md)
 - [JSON Schema](schemas/report-v1.schema.json)
 - [Synthetic example](examples/synthetic-report.json)
+
+## Offline validation
+
+See [validator instructions](docs/validation.md) and [Son of Anton integration](docs/aristotle.md).
