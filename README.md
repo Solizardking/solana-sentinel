@@ -60,3 +60,8 @@ License selection pending maintainer review.
 ## Offline validation
 
 See [validator instructions](docs/validation.md) and [Son of Anton integration](docs/aristotle.md).
+
+## Public intelligence index
+
+- [Static feed](public/feed.json)
+- [Publication and consumer guidance](docs/feed.md)
