@@ -46,3 +46,9 @@ This repository initially publishes documentation, not the private monitoring ru
 - [CLAWD Wallet](https://github.com/Solizardking/clawd-wallet)
 
 License selection pending maintainer review.
+
+## Machine-readable reports
+
+- [Report format v1](docs/report-format.md)
+- [JSON Schema](schemas/report-v1.schema.json)
+- [Synthetic example](examples/synthetic-report.json)
